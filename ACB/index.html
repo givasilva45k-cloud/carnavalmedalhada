@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carnaval da Mealhada — ACB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- === LOADING SCREEN === -->
+<div id="loader">
+  <div class="loader-logo">ACB</div>
+  <p style="font-family:var(--font-serif);font-style:italic;color:var(--text-muted);margin-top:0.5rem;font-size:0.95rem;">Carnaval da Mealhada</p>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- === CONFETTI === -->
+<div class="confetti-container" id="confettiContainer"></div>
+
+<!-- === LIGHTBOX === -->
+<div id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">✕</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- === NAVBAR === -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <img src="Logo da acb/acb logo.png" alt="ACB Logo" height="100" width="100">
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero">Início</a></li>
+    <li><a href="#historia">História</a></li>
+    <li><a href="#escolas">Escolas</a></li>
+    <li><a href="#eventos">Eventos</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#footer">Contacto</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- === MOBILE MENU === -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero" class="mob-link">Início</a>
+  <a href="#historia" class="mob-link">História</a>
+  <a href="#escolas" class="mob-link">Escolas</a>
+  <a href="#eventos" class="mob-link">Eventos</a>
+  <a href="#galeria" class="mob-link">Galeria</a>
+  <a href="#footer" class="mob-link">Contacto</a>
+</div>
+
+<!-- === HERO === -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">✦ O maior Carnaval de Portugal ✦</span>
+    <h1 class="hero-title" data-text="CARNAVAL DA MEALHADA">CARNAVAL<br>DA MEALHADA</h1>
+    <p class="hero-subtitle">Carnaval Luso-Brasileiro da Bairrada</p>
+    <div class="hero-ctas">
+      <a href="https://www.bol.pt/Comprar/Bilhetes/169945-corso_carnavalesco_domingo_carnaval_mealhada_2026-carnaval_mealhada/" target="_blank" class="btn-primary">🎟 Comprar Bilhetes</a>
+      <a href="#historia" class="btn-outline">Saber Mais</a>
+    </div>
+    
+    <div class="countdown-wrapper">
+      <p class="countdown-label">Próximo desfile — 09 de Janeiro de 2027</p>
+      <div class="countdown" id="countdown">
+        <div class="cd-card">
+          <span class="cd-value" id="cd-days">--</span>
+          <span class="cd-unit">Dias</span>
+        </div>
+        <div class="cd-card">
+          <span class="cd-value" id="cd-hours">--</span>
+          <span class="cd-unit">Horas</span>
+        </div>
+        <div class="cd-card">
+          <span class="cd-value" id="cd-mins">--</span>
+          <span class="cd-unit">Minutos</span>
+        </div>
+        <div class="cd-card">
+          <span class="cd-value" id="cd-secs">--</span>
+          <span class="cd-unit">Segundos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-fade"></div>
+</section>
+
+<!-- === STATS STRIP === -->
+<section id="stats">
+  <div class="stats-grid">
+    <div class="animate-in">
+      <div class="stat-number">70+</div>
+      <div class="stat-desc">Anos de História</div>
+    </div>
+    <div class="animate-in">
+      <div class="stat-number">4</div>
+      <div class="stat-desc">Escolas de Samba</div>
+    </div>
+    <div class="animate-in">
+      <div class="stat-number">50K+</div>
+      <div class="stat-desc">Espectadores</div>
+    </div>
+    <div class="animate-in">
+      <div class="stat-number">1.º</div>
+      <div class="stat-desc">Carnaval de Portugal</div>
+    </div>
+  </div>
+</section>
+
+<!-- === HISTÓRIA (VERSÃO CORRIGIDA COM ZIGUEZAGUE) === -->
+<section id="historia">
+  <div class="container">
+    <p class="section-label animate-in">✦ Desde 1952</p>
+    <h2 class="section-title animate-in">HISTÓRIA &<br>TRADIÇÃO</h2>
+  </div>
+  <div class="timeline">
+    <div class="tl-item animate-in">
+      <div class="tl-content">
+        <div class="tl-year">1952</div>
+        <div class="tl-event">Os Primeiros Passos</div>
+        <div class="tl-desc">Os primeiros desfiles de Carnaval iluminam as ruas da Mealhada. Uma pequena celebração popular que plantou uma semente que cresceria para tornar-se lenda.</div>
+      </div>
+      <div class="tl-dot">🎭</div>
+    </div>
+    <div class="tl-item animate-in" style="transition-delay:0.15s">
+      <div class="tl-content">
+        <div class="tl-year">1970s</div>
+        <div class="tl-event">Nasce o Samba</div>
+        <div class="tl-desc">As escolas de samba ganham forma e identidade. O ritmo brasileiro funde-se com o espírito da Bairrada, criando algo verdadeiramente único em Portugal.</div>
+      </div>
+      <div class="tl-dot">🥁</div>
+    </div>
+    <div class="tl-item animate-in" style="transition-delay:0.3s">
+      <div class="tl-content">
+        <div class="tl-year">1990s</div>
+        <div class="tl-event">Reconhecimento Nacional</div>
+        <div class="tl-desc">O Carnaval da Mealhada conquista palco nacional. Media, turistas e entusiastas de todo o país começam a marcar Mealhada no seu calendário anual.</div>
+      </div>
+      <div class="tl-dot">🏆</div>
+    </div>
+    <div class="tl-item animate-in" style="transition-delay:0.45s">
+      <div class="tl-content">
+        <div class="tl-year">2000s</div>
+        <div class="tl-event">Luso-Brasileiro</div>
+        <div class="tl-desc">Oficialmente baptizado "Carnaval Luso-Brasileiro da Bairrada", consolidando os laços culturais com o Brasil e afirmando a sua identidade única no panorama europeu.</div>
+      </div>
+      <div class="tl-dot">🌟</div>
+    </div>
+    <div class="tl-item animate-in" style="transition-delay:0.6s">
+      <div class="tl-content">
+        <div class="tl-year">Hoje</div>
+        <div class="tl-event">O Maior de Portugal</div>
+        <div class="tl-desc">Com mais de 50 mil espectadores por edição, o Carnaval da Mealhada é o maior e mais vibrante carnaval de Portugal — uma experiência que tem de ser vivida.</div>
+      </div>
+      <div class="tl-dot">👑</div>
+    </div>
+  </div>
+</section>
+
+<!-- === ESCOLAS === -->
+<section id="escolas">
+  <div class="container">
+    <p class="section-label animate-in">✦ As Rainhas do Sambódromo</p>
+    <h2 class="section-title animate-in">ESCOLAS<br>DE SAMBA</h2>
+    <p class="animate-in" style="font-family:var(--font-serif);font-style:italic;color:var(--text-muted);margin-top:1rem;font-size:1rem;">Passe o rato por cima de cada escola para descobrir mais</p>
+    <div class="escolas-grid" style="margin-top:3rem">
+
+      <!-- Sócios da Mangueira -->
+      <div class="escola-card animate-in" tabindex="0">
+        <div class="escola-card-inner">
+          <div class="escola-front">
+            <img src="4 escolas da acb/Sem fundo/Socios da mangueira logo.png" width="300" height="200">
+            <div class="escola-name">Sócios da Mangueira</div>
+            <div class="escola-titulos">🏆 6 Títulos</div>
+            <div class="flip-hint">hover para ver mais ↻</div>
+          </div>
+          <div class="escola-back">
+            <img src="4 escolas da acb/logo cor sem fundo/socios da mangueira-Photoroom.png" width="150" height="150">
+            <div class="escola-name">Sócios da Mangueira</div>
+            <div class="escola-fundacao">Fundada em 1968</div>
+            <div class="escola-slogan">"Verde e Rosa no coração!"</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Batuque -->
+      <div class="escola-card animate-in" tabindex="0" style="transition-delay:0.3s">
+        <div class="escola-card-inner">
+          <div class="escola-front">
+            <img src="4 escolas da acb/Sem fundo/Batuque logo.png" width="300" height="200">
+            <div class="escola-name">Batuque</div>
+            <div class="escola-titulos">🏆 5 Títulos</div>
+            <div class="flip-hint">hover para ver mais ↻</div>
+          </div>
+          <div class="escola-back">
+            <img src="4 escolas da acb/logo cor sem fundo/batuque-Photoroom (1).png" width="150" height="150">
+            <div class="escola-name" style="color:#111">Batuque</div>
+            <div class="escola-fundacao" style="color:rgba(0,0,0,0.6)">Fundada em 1975</div>
+            <div class="escola-slogan" style="color:#111">"Vermelho que pulsa, branco que brilha!"</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Amigos da Tijuca -->
+      <div class="escola-card animate-in" tabindex="0" style="transition-delay:0.15s">
+        <div class="escola-card-inner">
+          <div class="escola-front">
+            <img src="4 escolas da acb/Sem fundo/Amigos  da tijuca logo.png" width="200" height="200">
+            <div class="escola-name">Amigos da Tijuca</div>
+            <div class="escola-titulos">🏆 4 Títulos</div>
+            <div class="flip-hint">hover para ver mais ↻</div>
+          </div>
+          <div class="escola-back">
+            <img src="4 escolas da acb/logo cor sem fundo/amigos da tijuca-Photoroom.png" width="150" height="150">
+            <div class="escola-name">Amigos da Tijuca</div>
+            <div class="escola-fundacao">Fundada em 1972</div>
+            <div class="escola-slogan">"Azul e ouro, orgulho meu!"</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Real Imperatriz -->
+      <div class="escola-card animate-in" tabindex="0" style="transition-delay:0.45s">
+        <div class="escola-card-inner">
+          <div class="escola-front">
+            <img src="4 escolas da acb/Sem fundo/Real imperatriz logo.png" width="300" height="200">
+            <div class="escola-name">Real Imperatriz</div>
+            <div class="escola-titulos">🏆 3 Títulos</div>
+            <div class="flip-hint">hover para ver mais ↻</div>
+          </div>
+          <div class="escola-back">
+            <img src="4 escolas da acb/logo cor sem fundo/real imperatriz-Photoroom.png" width="200" height="200">
+            <div class="escola-name">Real Imperatriz</div>
+            <div class="escola-fundacao">Fundada em 1980</div>
+            <div class="escola-slogan">"Roxo e dourado — realeza do samba!"</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- === EVENTOS === -->
+<section id="eventos">
+  <div class="container">
+    <p class="section-label animate-in">✦ Programação 2026</p>
+    <h2 class="section-title animate-in">EVENTOS &<br>ATIVIDADES</h2>
+    <div class="eventos-grid">
+
+      <div class="evento-card animate-in">
+        <span class="evento-icon">🎶</span>
+        <div class="evento-tipo">Festival</div>
+        <div class="evento-nome">Festival de Samba</div>
+        <div class="evento-desc">A maior concentração de samba fora do Brasil. Noites de ritmo, cor e paixão com as quatro escolas da Bairrada em competição pelo título mais cobiçado do Carnaval português.</div>
+        <div class="evento-dates">
+          <div class="evento-date-row"><span class="dot"></span>27 Fev — Ensaio Geral &amp; Abertura</div>
+          <div class="evento-date-row"><span class="dot"></span>28 Fev — Desfile das Escolas <span class="badge">Principal</span></div>
+          <div class="evento-date-row"><span class="dot"></span>01 Mar — Parada da Vitória</div>
+        </div>
+      </div>
+
+      <div class="evento-card animate-in" style="transition-delay:0.15s">
+        <span class="evento-icon">🍷</span>
+        <div class="evento-tipo">Gastronomia</div>
+        <div class="evento-nome">Tasquinhas da ACB</div>
+        <div class="evento-desc">O prazer da Bairrada à mesa! Leitão assado, enchidos regionais, vinhos da denominação e petiscos tradicionais num ambiente animado de festa e convívio.</div>
+        <table class="horarios-table">
+          <thead>
+            <tr><th>Dia</th><th>Abertura</th><th>Fecho</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Sexta, 27 Fev</td><td>17h00</td><td>02h00</td></tr>
+            <tr><td>Sábado, 28 Fev</td><td>12h00</td><td>04h00</td></tr>
+            <tr><td>Domingo, 01 Mar</td><td>12h00</td><td>22h00</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="evento-card animate-in" style="transition-delay:0.3s">
+        <span class="evento-icon">👑</span>
+        <div class="evento-tipo">Concurso</div>
+        <div class="evento-nome">Rainha do Carnaval</div>
+        <div class="evento-desc">O concurso que elege a figura que encarna o espírito do carnaval. Elegância, carisma e alegria num espetáculo de beleza e brilho que abre a temporada oficial.</div>
+        <div class="evento-dates">
+          <div class="evento-date-row"><span class="dot"></span>21 Fev — Seleção Regional</div>
+          <div class="evento-date-row"><span class="dot"></span>26 Fev — Gala Final <span class="badge">Gala</span></div>
+          <div class="evento-date-row"><span class="dot"></span>Teatro Municipal da Mealhada</div>
+        </div>
+      </div>
+
+      <div class="evento-card animate-in" style="transition-delay:0.45s">
+        <span class="evento-icon">🥁</span>
+        <div class="evento-tipo">Cultura</div>
+        <div class="evento-nome">Oficinas de Samba</div>
+        <div class="evento-desc">Aberto a todos! Workshops de percussão, dança de samba e criação de fantasias. Uma oportunidade única para mergulhar na cultura carnavalesca da Bairrada.</div>
+        <div class="evento-dates">
+          <div class="evento-date-row"><span class="dot"></span>Fevereiro — Todos os Sábados</div>
+          <div class="evento-date-row"><span class="dot"></span>10h00 – 13h00 | Gratuito</div>
+          <div class="evento-date-row"><span class="dot"></span>Centro Cultural da Mealhada <span class="badge">Grátis</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- === GALERIA NOVA === -->
+<section id="galeria">
+  <div class="gal-wrap">
+
+    <!-- Cabeçalho -->
+    <div class="gal-header container">
+      <p class="section-label animate-in">✦ Momentos Inesquecíveis</p>
+      <h2 class="section-title animate-in gal-title-glow">GALERIA</h2>
+      <p class="gal-subtitle animate-in">Revive os melhores momentos do Carnaval da Mealhada</p>
+    </div>
+
+    <!-- Tabs de anos -->
+    <div class="gal-tabs-outer">
+      <button class="gal-tab-arrow gal-tab-arrow--left" id="tabArrowLeft" aria-label="anterior">‹</button>
+      <div class="gal-tabs-scroll" id="galTabsScroll">
+        <div class="gal-tabs" id="galTabs">
+          <!-- gerado por JS -->
+        </div>
+      </div>
+      <button class="gal-tab-arrow gal-tab-arrow--right" id="tabArrowRight" aria-label="seguinte">›</button>
+    </div>
+
+    <div class="container">
+
+      <!-- Card destaque -->
+      <div class="gal-destaque animate-in" id="galDestaque"></div>
+
+      <!-- Filtros -->
+      <div class="gal-filtros" id="galFiltros">
+        <!-- gerado por JS -->
+      </div>
+
+      <!-- Subsecção Fotos -->
+      <div class="gal-subsec" id="galSecFotos">
+        <div class="gal-subsec-header">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span class="gal-subsec-title">Fotografias</span>
+          <span class="gal-subsec-sub">Fotos retiradas do Instagram e Facebook oficiais</span>
+        </div>
+        <div class="gal-foto-grid" id="galFotoGrid"></div>
+        <div class="gal-empty" id="galFotoEmpty" style="display:none">
+          <span>📷</span> Conteúdo em breve...
+        </div>
+      </div>
+
+      <!-- Separador -->
+      <div class="gal-sep">
+        <div class="gal-sep-line"></div>
+        <div class="gal-sep-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+        <div class="gal-sep-line"></div>
+      </div>
+
+      <!-- Subsecção Vídeos -->
+      <div class="gal-subsec" id="galSecVideos">
+        <div class="gal-subsec-header">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          <span class="gal-subsec-title">Vídeos</span>
+          <span class="gal-subsec-sub">Vídeos do canal oficial no YouTube</span>
+        </div>
+        <div class="gal-video-grid" id="galVideoGrid"></div>
+        <div class="gal-empty" id="galVideoEmpty" style="display:none">
+          <span>🎬</span> Conteúdo em breve...
+        </div>
+      </div>
+
+    </div><!-- /container -->
+  </div><!-- /gal-wrap -->
+</section>
+
+<!-- Lightbox Galeria -->
+<div id="galLightbox" class="gal-lightbox">
+  <div class="gal-lb-backdrop" id="galLbBackdrop"></div>
+  <div class="gal-lb-inner">
+    <button class="gal-lb-close" id="galLbClose">✕</button>
+    <button class="gal-lb-nav gal-lb-nav--prev" id="galLbPrev">‹</button>
+    <button class="gal-lb-nav gal-lb-nav--next" id="galLbNext">›</button>
+    <div class="gal-lb-img-wrap">
+      <img id="galLbImg" src="" alt="">
+    </div>
+    <div class="gal-lb-bar">
+      <div class="gal-lb-bar-left">
+        <span id="galLbCounter" class="gal-lb-counter"></span>
+        <span id="galLbEscola" class="gal-lb-badge-escola"></span>
+        <span id="galLbFonte" class="gal-lb-badge-fonte"></span>
+      </div>
+      <button class="gal-lb-share-btn" id="galLbShareBtn">📤 Partilhar esta foto</button>
+    </div>
+  </div>
+</div>
+
+<!-- Painel de Partilha -->
+<div id="galSharePanel" class="gal-share-panel">
+  <div class="gal-share-backdrop" id="galShareBackdrop"></div>
+  <div class="gal-share-box">
+    <div class="gal-share-title">Partilhar este momento</div>
+    <div class="gal-share-btns">
+      <button class="gal-share-opt" id="shareFB">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        Facebook
+      </button>
+      <button class="gal-share-opt" id="shareWA">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        WhatsApp
+      </button>
+      <button class="gal-share-opt" id="shareIG">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="url(#igGrad)"><defs><linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#f09433"/><stop offset="25%" style="stop-color:#e6683c"/><stop offset="50%" style="stop-color:#dc2743"/><stop offset="75%" style="stop-color:#cc2366"/><stop offset="100%" style="stop-color:#bc1888"/></linearGradient></defs><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        Instagram
+      </button>
+      <button class="gal-share-opt" id="shareLink">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+        Copiar Link
+      </button>
+    </div>
+    <button class="gal-share-close" id="galShareClose">✕</button>
+  </div>
+</div>
+
+<!-- === FOOTER === -->
+<footer id="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">
+        <img src="Logo da acb/acb logo.png" alt="ACB Logo" height="100" width="100">
+      </div>
+      <p class="footer-tagline">Associação do Carnaval da Bairrada — guardiã da maior festa de Portugal desde 1952.</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/carnavalmealhada/?hl=pt" target="_blank" class="social-link" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/carnaval.mealhada/" target="_blank" class="social-link" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+        </a>
+        <a href="https://www.youtube.com/@Carnavalmealhada" target="_blank" class="social-link" aria-label="YouTube">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+            <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul class="footer-links">
+        <li><a href="#hero">Início</a></li>
+        <li><a href="#historia">História</a></li>
+        <li><a href="#escolas">Escolas de Samba</a></li>
+        <li><a href="#eventos">Eventos</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <div class="footer-contact">
+        <a href="https://www.google.com/maps/place/Mealhada/@40.3808282,-8.449554,3a,89.1y,186.82h,86.86t/data=!3m7!1e1!3m5!1shuEbFTPPSAqaojF6pvuACA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D3.1432981028901423%26panoid%3DhuEbFTPPSAqaojF6pvuACA%26yaw%3D186.82284376755095!7i16384!8i8192!4m15!1m8!3m7!1s0xd2300e23602e647:0xe2dcace183381f4d!2sMealhada!3b1!8m2!3d40.3807921!4d-8.4495814!16s%2Fg%2F120ph28g!3m5!1s0xd2300e23602e647:0xe2dcace183381f4d!8m2!3d40.3807921!4d-8.4495814!16s%2Fg%2F120ph28g?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D
+              target="_blank" target="_blank" >📍 Mealhada, Aveiro, Portugal</a>
+        <span>📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ed8a889f8c81ad8c8e8fc080888c81858c898cc39d99">carnavalbairrada@gmail.com</a></span>
+        <span>📞 +351 231 200 000</span>
+        <span>🗓 Fev / Mar 2026</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© <span id="footerYear"></span> ACB — Associação do Carnaval da Bairrada. Todos os direitos reservados.</p>
+    <div class="footer-legal">
+      <a href="#">Política de Privacidade</a>
+      <a href="#">Termos de Uso</a>
+    </div>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+/* === LOADING SCREEN === */
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('loader').classList.add('hidden');
+  }, 1500);
+});
+
+/* === CONFETTI === */
+(function() {
+  const container = document.getElementById('confettiContainer');
+  const colors = ['#FF6B00','#FFD700','#39FF14','#6A0DAD','#FF3366','#00CFFF','#FF6EFF'];
+  for (let i = 0; i < 40; i++) {
+    const c = document.createElement('div');
+    c.className = 'confetti';
+    c.style.cssText = `
+      left:${Math.random()*100}%;
+      background:${colors[Math.floor(Math.random()*colors.length)]};
+      width:${4+Math.random()*8}px;
+      height:${4+Math.random()*8}px;
+      animation-duration:${6+Math.random()*12}s;
+      animation-delay:${Math.random()*10}s;
+      opacity:${0.4+Math.random()*0.5};
+      border-radius:${Math.random()>0.5?'50%':'2px'};
+    `;
+    container.appendChild(c);
+  }
+})();
+
+/* === NAVBAR === */
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+  const sections = ['hero','historia','escolas','eventos','galeria','footer'];
+  let current = '';
+  sections.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && window.scrollY >= el.offsetTop - 120) current = id;
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.classList.toggle('active', a.getAttribute('href') === '#'+current);
+  });
+});
+
+/* === HAMBURGER === */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+});
+document.querySelectorAll('.mob-link').forEach(a => {
+  a.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+});
+
+/* === COUNTDOWN === */
+function updateCountdown() {
+  const target = new Date('2026-02-28T14:00:00').getTime();
+  const now = Date.now();
+  const diff = target - now;
+  if (diff <= 0) {
+    document.getElementById('cd-days').textContent = '99';
+    document.getElementById('cd-hours').textContent = '88';
+    document.getElementById('cd-mins').textContent = '077';
+    document.getElementById('cd-secs').textContent = '560';
+    return;
+  }
+  const days = Math.floor(diff / 86400000);
+  const hours = Math.floor((diff % 86400000) / 3600000);
+  const mins = Math.floor((diff % 3600000) / 60000);
+  const secs = Math.floor((diff % 60000) / 1000);
+  const pad = n => String(n).padStart(2,'0');
+  const update = (id, val) => {
+    const el = document.getElementById(id);
+    if (el.textContent !== pad(val)) {
+      el.classList.remove('flip');
+      void el.offsetWidth;
+      el.classList.add('flip');
+      el.textContent = pad(val);
+    }
+  };
+  update('cd-days', days);
+  update('cd-hours', hours);
+  update('cd-mins', mins);
+  update('cd-secs', secs);
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+/* === INTERSECTION OBSERVER === */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+document.querySelectorAll('.animate-in').forEach(el => observer.observe(el));
+
+/* ============================================================
+   GALERIA — DADOS
+   ============================================================ */
+const ESCOLAS_COR = {
+  'Sócios da Mangueira': '#009A44',
+  'Amigos da Tijuca':    '#003DA5',
+  'Batuque':             '#CC0000',
+  'Real Imperatriz':     '#6A0DAD',
+  'Festival de Samba':   '#FF6B00',
+  'Tasquinhas':          '#8B4513',
+  'Todas':               '#FF6B00'
+};
+
+// Gera placeholder canvas como data URL
+function makePlaceholder(w, h, c1, c2, emoji, label) {
+  const cv = document.createElement('canvas');
+  cv.width = w; cv.height = h;
+  const ctx = cv.getContext('2d');
+  const g = ctx.createLinearGradient(0,0,w,h);
+  g.addColorStop(0, c1+'CC'); g.addColorStop(1, c2+'BB');
+  ctx.fillStyle = g; ctx.fillRect(0,0,w,h);
+  ctx.globalAlpha=0.12; ctx.fillStyle='#fff';
+  ctx.beginPath(); ctx.arc(w*0.15,h*0.8,h*0.6,0,Math.PI*2); ctx.fill();
+  ctx.beginPath(); ctx.arc(w*0.85,h*0.15,h*0.45,0,Math.PI*2); ctx.fill();
+  ctx.globalAlpha=1;
+  ctx.font=`${Math.floor(h*0.22)}px serif`; ctx.textAlign='center'; ctx.textBaseline='middle';
+  ctx.fillStyle='rgba(255,255,255,0.85)'; ctx.fillText(emoji,w/2,h*0.42);
+  ctx.font=`bold ${Math.min(14,h*0.07)}px Nunito,sans-serif`;
+  ctx.fillStyle='rgba(255,255,255,0.9)'; ctx.fillText(label,w/2,h*0.74);
+  return cv.toDataURL();
+}
+
+const P = [
+  ['#FF6B00','#FFD700'],['#6A0DAD','#FF3366'],['#009A44','#E60073'],
+  ['#003DA5','#FFD700'],['#CC0000','#FF6B00'],['#6A0DAD','#39FF14'],
+  ['#FF6EFF','#FF6B00'],['#00CFFF','#FFD700'],['#FF3366','#6A0DAD'],
+  ['#FFD700','#CC0000'],['#39FF14','#003DA5'],['#E60073','#FFD700'],
+  ['#009A44','#FFD700'],['#003DA5','#FF3366'],['#CC0000','#6A0DAD'],
+  ['#FF6B00','#6A0DAD']
+];
+
+const galeriaFotos = {
+  "2026": [
+    { src: makePlaceholder(400,260,...P[0],'🎭','Desfile 2026 — Abertura'),      alt:'Desfile abertura 2026',     fonte:'Instagram', escola:'Sócios da Mangueira' },
+    { src: makePlaceholder(400,200,...P[1],'👑','Rainha 2026'),                   alt:'Rainha do Carnaval 2026',   fonte:'Facebook',  escola:'Festival de Samba'   },
+    { src: makePlaceholder(400,300,...P[2],'🥁','Batuque 2026'),                  alt:'Batuque em desfile 2026',   fonte:'Instagram', escola:'Batuque'              },
+    { src: makePlaceholder(400,220,...P[3],'💃','Tijuca 2026'),                   alt:'Amigos da Tijuca 2026',     fonte:'Instagram', escola:'Amigos da Tijuca'     },
+    { src: makePlaceholder(400,280,...P[4],'🏆','Imperatriz 2026'),               alt:'Real Imperatriz 2026',      fonte:'Facebook',  escola:'Real Imperatriz'      },
+    { src: makePlaceholder(400,190,...P[5],'🍷','Tasquinhas 2026'),               alt:'Tasquinhas da ACB 2026',    fonte:'Instagram', escola:'Tasquinhas'           },
+    { src: makePlaceholder(400,240,...P[6],'🎶','Samba ao Vivo 2026'),            alt:'Samba ao vivo 2026',        fonte:'Instagram', escola:'Festival de Samba'   },
+    { src: makePlaceholder(400,210,...P[7],'🎊','Grande Final 2026'),             alt:'Grande Final 2026',         fonte:'Facebook',  escola:'Sócios da Mangueira' },
+  ],
+  "2025": [
+    { src: makePlaceholder(400,260,...P[8],'🎭','Desfile 2025'),                  alt:'Desfile 2025',              fonte:'Instagram', escola:'Batuque'              },
+    { src: makePlaceholder(400,300,...P[9],'🥁','Ritmo 2025'),                    alt:'Ritmo da Bairrada 2025',    fonte:'Facebook',  escola:'Amigos da Tijuca'     },
+    { src: makePlaceholder(400,200,...P[10],'👑','Rainha 2025'),                  alt:'Rainha 2025',               fonte:'Instagram', escola:'Festival de Samba'   },
+    { src: makePlaceholder(400,260,...P[11],'🌟','Mangueira 2025'),               alt:'Sócios da Mangueira 2025',  fonte:'Instagram', escola:'Sócios da Mangueira' },
+    { src: makePlaceholder(400,220,...P[12],'🏆','Imperatriz 2025'),              alt:'Real Imperatriz 2025',      fonte:'Facebook',  escola:'Real Imperatriz'      },
+    { src: makePlaceholder(400,280,...P[13],'🎉','Tasquinhas 2025'),              alt:'Tasquinhas 2025',           fonte:'Instagram', escola:'Tasquinhas'           },
+    { src: makePlaceholder(400,190,...P[14],'💃','Final 2025'),                   alt:'Grande Final 2025',         fonte:'Facebook',  escola:'Festival de Samba'   },
+  ],
+  "2024": [
+    { src: makePlaceholder(400,240,...P[0],'🎭','Desfile 2024'),                  alt:'Desfile 2024',              fonte:'Instagram', escola:'Sócios da Mangueira' },
+    { src: makePlaceholder(400,300,...P[2],'🥁','Batuque 2024'),                  alt:'Batuque 2024',              fonte:'Facebook',  escola:'Batuque'              },
+    { src: makePlaceholder(400,180,...P[3],'💃','Tijuca 2024'),                   alt:'Amigos da Tijuca 2024',     fonte:'Instagram', escola:'Amigos da Tijuca'     },
+    { src: makePlaceholder(400,260,...P[5],'🏆','Imperatriz 2024'),               alt:'Real Imperatriz 2024',      fonte:'Instagram', escola:'Real Imperatriz'      },
+    { src: makePlaceholder(400,220,...P[7],'🍷','Tasquinhas 2024'),               alt:'Tasquinhas 2024',           fonte:'Facebook',  escola:'Tasquinhas'           },
+  ],
+  "2023": [
+    { src: makePlaceholder(400,260,...P[1],'🎊','Carnaval 2023'),                 alt:'Carnaval 2023',             fonte:'Instagram', escola:'Batuque'              },
+    { src: makePlaceholder(400,200,...P[4],'🌟','Mangueira 2023'),                alt:'Sócios da Mangueira 2023',  fonte:'Facebook',  escola:'Sócios da Mangueira' },
+    { src: makePlaceholder(400,300,...P[6],'🎶','Samba 2023'),                    alt:'Festival de Samba 2023',    fonte:'Instagram', escola:'Festival de Samba'   },
+    { src: makePlaceholder(400,230,...P[9],'💃','Tijuca 2023'),                   alt:'Amigos da Tijuca 2023',     fonte:'Instagram', escola:'Amigos da Tijuca'     },
+  ],
+  "2022": [
+    { src: makePlaceholder(400,240,...P[11],'🎭','Carnaval 2022'),                alt:'Carnaval 2022',             fonte:'Facebook',  escola:'Real Imperatriz'      },
+    { src: makePlaceholder(400,280,...P[13],'🥁','Desfile 2022'),                 alt:'Desfile 2022',              fonte:'Instagram', escola:'Batuque'              },
+  ],
+  "2021": [],
+  "2020": [
+    { src: makePlaceholder(400,260,...P[15],'🎊','Último Carnaval 2020'),         alt:'Carnaval 2020',             fonte:'Instagram', escola:'Festival de Samba'   },
+    { src: makePlaceholder(400,210,...P[8],'🎭','Desfile 2020'),                  alt:'Desfile 2020',              fonte:'Facebook',  escola:'Sócios da Mangueira' },
+    { src: makePlaceholder(400,300,...P[12],'🥁','Batuque 2020'),                 alt:'Batuque 2020',              fonte:'Instagram', escola:'Batuque'              },
+  ]
+};
+
+const galeriaVideos = {
+  "2026": [
+    { id:'dQw4w9WgXcQ', titulo:'Desfile Carnaval Mealhada 2026 — Completo',           escola:'Festival de Samba'   },
+    { id:'dQw4w9WgXcQ', titulo:'Sócios da Mangueira — Apresentação 2026',             escola:'Sócios da Mangueira' },
+  ],
+  "2025": [
+    { id:'dQw4w9WgXcQ', titulo:'Carnaval da Mealhada 2025 — Highlights',              escola:'Festival de Samba'   },
+    { id:'dQw4w9WgXcQ', titulo:'Batuque em Destaque 2025',                            escola:'Batuque'             },
+    { id:'dQw4w9WgXcQ', titulo:'Amigos da Tijuca — Desfile Completo 2025',            escola:'Amigos da Tijuca'    },
+  ],
+  "2024": [
+    { id:'dQw4w9WgXcQ', titulo:'Desfile das Escolas 2024',                            escola:'Festival de Samba'   },
+    { id:'dQw4w9WgXcQ', titulo:'Real Imperatriz — Melhor Desfile 2024',               escola:'Real Imperatriz'     },
+    { id:'dQw4w9WgXcQ', titulo:'Tasquinhas da ACB 2024 — Ambiente',                  escola:'Tasquinhas'          },
+  ],
+  "2023": [
+    { id:'dQw4w9WgXcQ', titulo:'Carnaval Mealhada 2023 — Edição Especial',           escola:'Festival de Samba'   },
+  ],
+  "2022": [
+    { id:'dQw4w9WgXcQ', titulo:'Regresso ao Carnaval 2022',                          escola:'Festival de Samba'   },
+  ],
+  "2021": [],
+  "2020": [
+    { id: "https://www.youtube.com/watch?v=_tY_TJcECMY", titulo:'Carnaval da Mealhada 2020 — Último antes da pausa',  escola:'Festival de Samba'   },
+  ]
+};
+
+const destaquePorAno = {
+  "2026": { tipo:'foto', src: galeriaFotos['2026'][0]?.src, titulo:'O Maior Desfile de Sempre', descricao:'2026 promete bater todos os recordes com 4 escolas em forma máxima, um sambódromo remodelado e mais de 50 mil espectadores esperados nas ruas da Mealhada.', escola:'Sócios da Mangueira' },
+  "2025": { tipo:'video', videoId:'dQw4w9WgXcQ', titulo:'Uma Noite Inesquecível', descricao:'O Carnaval de 2025 ficou marcado pela performance épica do Batuque e pela emocionante coroação da Rainha. Uma edição que entrou diretamente para a história.', escola:'Batuque' },
+  "2024": { tipo:'foto', src: galeriaFotos['2024'][0]?.src, titulo:'A Festa do Regresso', descricao:'2024 celebrou o regresso em grande ao sambódromo da Mealhada. Cores, ritmo e muita alegria numa edição marcada pela energia renovada das quatro escolas.', escola:'Amigos da Tijuca' },
+  "2023": { tipo:'foto', src: galeriaFotos['2023'][0]?.src, titulo:'Três Anos de Espera', descricao:'Depois de dois anos difíceis, 2023 foi a confirmação de que o carnaval da Bairrada é eterno. Multidões nas ruas, lágrimas de alegria e samba sem parar.', escola:'Sócios da Mangueira' },
+  "2022": { tipo:'foto', src: galeriaFotos['2022'][0]?.src, titulo:'O Renascimento', descricao:'2022 marcou o regresso com restrições ainda presentes, mas o espírito do carnaval prevaleceu. Uma edição histórica pela sua resiliência.', escola:'Real Imperatriz' },
+  "2021": { tipo:'foto', src:null, titulo:'Ano de Pausa', descricao:'Em 2021, o carnaval foi suspenso pela segunda vez consecutiva devido à pandemia. Um ano de saudade, mas também de preparação para um regresso memorável.', escola:'Festival de Samba' },
+  "2020": { tipo:'video', videoId:'dQw4w9WgXcQ', titulo:'O Último Grande Desfile', descricao:'2020 foi o último carnaval antes da longa pausa. Uma edição que sem saber fechou um capítulo e abriu outro, para sempre guardada na memória coletiva da Bairrada.', escola:'Batuque' },
+};
+
+/* ============================================================
+   GALERIA — ENGINE
+   ============================================================ */
+const ANOS = ['2026','2025','2024','2023','2022','2021','2020'];
+let anoAtivo = '2026';
+let filtroAtivo = 'Todas';
+let lbFotosAtivas = [];
+let lbIndex = 0;
+let shareRef = null;
+
+function calcTotais(ano) {
+  return (galeriaFotos[ano]?.length||0) + (galeriaVideos[ano]?.length||0);
+}
+
+/* --- Tabs --- */
+function buildTabs() {
+  const container = document.getElementById('galTabs');
+  container.innerHTML = '';
+  ANOS.forEach(ano => {
+    const total = calcTotais(ano);
+    const btn = document.createElement('button');
+    btn.className = 'gal-tab' + (ano === anoAtivo ? ' gal-tab--ativo' : '');
+    btn.dataset.ano = ano;
+    btn.innerHTML = `<span class="gal-tab-ano">${ano}</span><span class="gal-tab-badge">${total}</span>`;
+    btn.addEventListener('click', () => setAno(ano));
+    container.appendChild(btn);
+  });
+}
+
+function setAno(ano) {
+  anoAtivo = ano;
+  filtroAtivo = 'Todas';
+  document.querySelectorAll('.gal-tab').forEach(t => t.classList.toggle('gal-tab--ativo', t.dataset.ano === ano));
+  renderDestaque(ano);
+  buildFiltros(ano);
+  renderFotos(ano);
+  renderVideos(ano);
+}
+
+/* --- Setas tabs mobile --- */
+document.getElementById('tabArrowLeft').addEventListener('click', () => {
+  document.getElementById('galTabsScroll').scrollBy({left:-120,behavior:'smooth'});
+});
+document.getElementById('tabArrowRight').addEventListener('click', () => {
+  document.getElementById('galTabsScroll').scrollBy({left:120,behavior:'smooth'});
+});
+
+/* --- Destaque --- */
+function renderDestaque(ano) {
+  const d = destaquePorAno[ano];
+  const cor = ESCOLAS_COR[d.escola] || '#FF6B00';
+  const container = document.getElementById('galDestaque');
+  if (!d) { container.innerHTML=''; return; }
+
+  let mediaHtml = '';
+  if (d.tipo === 'video') {
+    mediaHtml = `<div class="gal-dest-video-wrap"><iframe src="https://www.youtube.com/embed/${d.videoId}" frameborder="0" allowfullscreen loading="lazy"></iframe></div>`;
+  } else if (d.src) {
+    mediaHtml = `<img class="gal-dest-img" src="${d.src}" alt="${d.titulo}">`;
+  } else {
+    mediaHtml = `<div class="gal-dest-vazio"><span>📷</span><span>Em breve</span></div>`;
+  }
+
+  container.innerHTML = `
+    <div class="gal-dest-media">${mediaHtml}</div>
+    <div class="gal-dest-info">
+      <span class="gal-dest-badge">DESTAQUE ${ano}</span>
+      <h3 class="gal-dest-titulo">${d.titulo}</h3>
+      <p class="gal-dest-desc">${d.descricao}</p>
+      <span class="gal-dest-escola" style="background:${cor}22;color:${cor};border-color:${cor}55">${d.escola}</span>
+      ${d.tipo==='video' ? `<button class="gal-dest-cta" onclick="abrirYT('${d.videoId}')">▶ Ver Vídeo</button>` : (d.src ? `<button class="gal-dest-cta" onclick="abrirLightboxDest('${ano}')">🔍 Ver Foto</button>` : '')}
+    </div>
+  `;
+}
+
+function abrirYT(id) {
+  window.open(`https://www.youtube.com/watch?v=${id}`,'_blank');
+}
+function abrirLightboxDest(ano) {
+  const fotos = getFotosFiltradas(ano);
+  if (fotos.length) abrirLightbox(fotos, 0);
+}
+
+/* --- Filtros --- */
+function buildFiltros(ano) {
+  const fotos = galeriaFotos[ano] || [];
+  const videos = galeriaVideos[ano] || [];
+  const todas = [...fotos.map(f=>f.escola),...videos.map(v=>v.escola)];
+  const presentes = ['Todas',...new Set(todas)];
+
+  const container = document.getElementById('galFiltros');
+  container.innerHTML = '';
+  const icones = {'Todas':'🎭','Sócios da Mangueira':'🟢','Amigos da Tijuca':'🔵','Batuque':'🔴','Real Imperatriz':'🟣','Festival de Samba':'🎪','Tasquinhas':'🍽️'};
+
+  presentes.forEach(escola => {
+    const cor = ESCOLAS_COR[escola] || '#FF6B00';
+    const count = escola === 'Todas' ? fotos.length + videos.length
+      : fotos.filter(f=>f.escola===escola).length + videos.filter(v=>v.escola===escola).length;
+    const btn = document.createElement('button');
+    btn.className = 'gal-filtro' + (escola===filtroAtivo?' gal-filtro--ativo':'');
+    btn.dataset.escola = escola;
+    btn.style.setProperty('--fc', cor);
+    btn.innerHTML = `${icones[escola]||'●'} ${escola} <span class="gal-filtro-count">${count}</span>`;
+    btn.addEventListener('click', () => setFiltro(escola, ano));
+    container.appendChild(btn);
+  });
+}
+
+function setFiltro(escola, ano) {
+  filtroAtivo = escola;
+  document.querySelectorAll('.gal-filtro').forEach(b => b.classList.toggle('gal-filtro--ativo', b.dataset.escola===escola));
+  renderFotos(ano);
+  renderVideos(ano);
+}
+
+/* --- Fotos --- */
+function getFotosFiltradas(ano) {
+  const fotos = galeriaFotos[ano] || [];
+  return filtroAtivo==='Todas' ? fotos : fotos.filter(f=>f.escola===filtroAtivo);
+}
+
+function renderFotos(ano) {
+  const fotos = getFotosFiltradas(ano);
+  const grid = document.getElementById('galFotoGrid');
+  const empty = document.getElementById('galFotoEmpty');
+  grid.innerHTML = '';
+
+  if (fotos.length === 0) {
+    if ((galeriaFotos[ano]||[]).length === 0) {
+      empty.innerHTML = `<span>📷</span> Conteúdo para ${ano} em breve...`;
+    } else {
+      empty.innerHTML = `<span>🔍</span> Nenhuma foto desta escola em ${ano}.`;
+    }
+    empty.style.display = 'flex';
+    return;
+  }
+  empty.style.display = 'none';
+
+  lbFotosAtivas = fotos;
+
+  fotos.forEach((foto, i) => {
+    const cor = ESCOLAS_COR[foto.escola] || '#FF6B00';
+    const isFB = foto.fonte === 'Facebook';
+    const fonteBadge = isFB
+      ? `<span class="gal-badge-fonte gal-badge-fb"><svg width="12" height="12" viewBox="0 0 24 24" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg> FB</span>`
+      : `<span class="gal-badge-fonte gal-badge-ig"><svg width="12" height="12" viewBox="0 0 24 24" fill="url(#igG2)"><defs><linearGradient id="igG2" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#f09433"/><stop offset="100%" style="stop-color:#bc1888"/></linearGradient></defs><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg> IG</span>`;
+
+    const div = document.createElement('div');
+    div.className = 'gal-foto-item';
+    div.style.transitionDelay = `${(i%6)*50}ms`;
+    div.innerHTML = `
+      ${fonteBadge}
+      <span class="gal-badge-escola" style="background:${cor}22;color:${cor};border:1px solid ${cor}44">${foto.escola}</span>
+      <img src="${foto.src}" alt="${foto.alt}" loading="lazy">
+      <div class="gal-foto-overlay">
+        <button class="gal-foto-btn" data-idx="${i}">🔍 Ver</button>
+        <button class="gal-foto-btn gal-foto-btn--share" data-idx="${i}">📤 Partilhar</button>
+      </div>
+    `;
+    div.querySelector('[data-idx]:first-of-type').addEventListener('click', e => {
+      e.stopPropagation();
+      abrirLightbox(lbFotosAtivas, parseInt(e.target.dataset.idx));
+    });
+    div.querySelector('.gal-foto-btn--share').addEventListener('click', e => {
+      e.stopPropagation();
+      abrirPartilha('foto', { ano: anoAtivo, idx: parseInt(e.target.dataset.idx) });
+    });
+    grid.appendChild(div);
+    requestAnimationFrame(() => div.classList.add('gal-foto-item--visible'));
+  });
+}
+
+/* --- Vídeos --- */
+function renderVideos(ano) {
+  const vids = (galeriaVideos[ano]||[]).filter(v => filtroAtivo==='Todas' || v.escola===filtroAtivo);
+  const grid = document.getElementById('galVideoGrid');
+  const empty = document.getElementById('galVideoEmpty');
+  grid.innerHTML = '';
+
+  if (vids.length === 0) {
+    if ((galeriaVideos[ano]||[]).length === 0) {
+      empty.innerHTML = `<span>🎬</span> Vídeos para ${ano} em breve...`;
+    } else {
+      empty.innerHTML = `<span>🔍</span> Nenhum vídeo desta escola em ${ano}.`;
+    }
+    empty.style.display = 'flex';
+    return;
+  }
+  empty.style.display = 'none';
+
+  vids.forEach((v, i) => {
+    const cor = ESCOLAS_COR[v.escola] || '#FF6B00';
+    const div = document.createElement('div');
+    div.className = 'gal-video-item';
+    div.style.transitionDelay = `${i*80}ms`;
+    div.innerHTML = `
+      <div class="gal-video-frame">
+        <iframe src="https://www.youtube.com/embed/${v.id}" frameborder="0" allowfullscreen loading="lazy" title="${v.titulo}"></iframe>
+      </div>
+      <div class="gal-video-info">
+        <span class="gal-video-titulo">${v.titulo}</span>
+        <div class="gal-video-meta">
+          <span class="gal-badge-escola" style="background:${cor}22;color:${cor};border:1px solid ${cor}44">${v.escola}</span>
+          <span class="gal-badge-yt"><svg width="12" height="12" viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> YouTube</span>
+          <button class="gal-video-share" onclick="abrirPartilha('video',{videoId:'${v.id}',titulo:'${v.titulo.replace(/'/g,'`')}'})">📤</button>
+        </div>
+      </div>
+    `;
+    grid.appendChild(div);
+    requestAnimationFrame(() => div.classList.add('gal-video-item--visible'));
+  });
+}
+
+/* --- Lightbox --- */
+function abrirLightbox(fotos, idx) {
+  lbFotosAtivas = fotos;
+  lbIndex = idx;
+  const foto = fotos[idx];
+  const cor = ESCOLAS_COR[foto.escola] || '#FF6B00';
+  const lb = document.getElementById('galLightbox');
+  document.getElementById('galLbImg').src = foto.src;
+  document.getElementById('galLbCounter').textContent = `${idx+1} / ${fotos.length}`;
+  document.getElementById('galLbEscola').textContent = foto.escola;
+  document.getElementById('galLbEscola').style.cssText = `background:${cor}22;color:${cor};border-color:${cor}55`;
+  document.getElementById('galLbFonte').textContent = foto.fonte;
+  document.getElementById('galLbFonte').className = 'gal-lb-badge-fonte' + (foto.fonte==='Facebook'?' gal-lb-fb':' gal-lb-ig');
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function navegarLightbox(dir) {
+  lbIndex = (lbIndex + dir + lbFotosAtivas.length) % lbFotosAtivas.length;
+  abrirLightbox(lbFotosAtivas, lbIndex);
+}
+
+function fecharLightbox() {
+  document.getElementById('galLightbox').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('galLbClose').addEventListener('click', fecharLightbox);
+document.getElementById('galLbBackdrop').addEventListener('click', fecharLightbox);
+document.getElementById('galLbPrev').addEventListener('click', () => navegarLightbox(-1));
+document.getElementById('galLbNext').addEventListener('click', () => navegarLightbox(1));
+document.getElementById('galLbShareBtn').addEventListener('click', () => {
+  abrirPartilha('foto', { ano: anoAtivo, idx: lbIndex });
+});
+
+/* --- Partilha --- */
+function abrirPartilha(tipo, ref) {
+  shareRef = { tipo, ref };
+  document.getElementById('galSharePanel').classList.add('open');
+}
+
+function fecharPartilha() {
+  document.getElementById('galSharePanel').classList.remove('open');
+}
+
+document.getElementById('galShareBackdrop').addEventListener('click', fecharPartilha);
+document.getElementById('galShareClose').addEventListener('click', fecharPartilha);
+
+function getShareUrl() {
+  const base = window.location.href.split('#')[0];
+  if (shareRef?.tipo === 'foto') return `${base}#galeria-${shareRef.ref.ano}-foto-${shareRef.ref.idx}`;
+  if (shareRef?.tipo === 'video') return `https://www.youtube.com/watch?v=${shareRef.ref.videoId}`;
+  return base + '#galeria';
+}
+
+document.getElementById('shareFB').addEventListener('click', () => {
+  window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(getShareUrl())}`, '_blank');
+});
+document.getElementById('shareWA').addEventListener('click', () => {
+  window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent('🎉 Carnaval da Mealhada: ' + getShareUrl())}`, '_blank');
+});
+document.getElementById('shareIG').addEventListener('click', () => {
+  navigator.clipboard.writeText(getShareUrl()).then(() => {
+    document.getElementById('shareIG').textContent = '✅ Link copiado! Partilha no IG';
+    setTimeout(() => { document.getElementById('shareIG').innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="url(#igGrad)"><use href="#igIcon"/></svg> Instagram`; }, 2000);
+  });
+});
+document.getElementById('shareLink').addEventListener('click', () => {
+  navigator.clipboard.writeText(getShareUrl()).then(() => {
+    const btn = document.getElementById('shareLink');
+    btn.textContent = '✅ Copiado!';
+    setTimeout(() => { btn.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg> Copiar Link`; }, 2000);
+  });
+});
+
+/* Teclado lightbox */
+document.addEventListener('keydown', e => {
+  if (document.getElementById('galLightbox').classList.contains('open')) {
+    if (e.key === 'Escape') fecharLightbox();
+    if (e.key === 'ArrowLeft') navegarLightbox(-1);
+    if (e.key === 'ArrowRight') navegarLightbox(1);
+  }
+});
+
+/* Deep-link por hash */
+(function() {
+  const hash = window.location.hash;
+  const m = hash.match(/^#galeria-(\d{4})-foto-(\d+)$/);
+  if (m) {
+    const ano = m[1], idx = parseInt(m[2]);
+    if (galeriaFotos[ano]) {
+      setAno(ano);
+      setTimeout(() => {
+        document.getElementById('galeria').scrollIntoView({behavior:'smooth'});
+        abrirLightbox(galeriaFotos[ano], Math.min(idx, galeriaFotos[ano].length-1));
+      }, 800);
+      return;
+    }
+  }
+})();
+
+/* Init galeria */
+buildTabs();
+setAno('2026');
+
+/* === FOOTER YEAR === */
+document.getElementById('footerYear').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
